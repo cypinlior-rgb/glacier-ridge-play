@@ -24,4 +24,6 @@ An open-world driving game for the browser, set on a small Iceland. Needs a comp
 
 "Subaru WRX STI" by skyfaltus, [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). Changed for this game.
 
+"Mustang_GT 2018" by Demonic Arts, [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). Changed for this game.
+
 Map data © [OpenStreetMap contributors](https://www.openstreetmap.org/copyright), Open Database License.
