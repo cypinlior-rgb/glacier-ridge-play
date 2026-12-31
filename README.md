@@ -38,4 +38,6 @@ An open-world driving game for the browser, set on a small Iceland. Needs a comp
 
 "Range Rover Evoque" by minghau, [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). Changed for this game.
 
+"Yaris GR 2026" by Tawy_Awy, [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). Changed for this game.
+
 Map data © [OpenStreetMap contributors](https://www.openstreetmap.org/copyright), Open Database License.
