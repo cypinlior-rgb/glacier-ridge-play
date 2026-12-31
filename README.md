@@ -32,4 +32,6 @@ An open-world driving game for the browser, set on a small Iceland. Needs a comp
 
 "Mini Cooper S" by Vaflois, [Sketchfab Free Standard licence](https://sketchfab.com/licenses). Changed for this game.
 
+"Toyota GR86" by markcedrickpizarro587, first made by Ghøst (3D Warehouse) and edited by Beyrd, [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). Changed for this game.
+
 Map data © [OpenStreetMap contributors](https://www.openstreetmap.org/copyright), Open Database License.
