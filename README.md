@@ -36,4 +36,6 @@ An open-world driving game for the browser, set on a small Iceland. Needs a comp
 
 "Volvo V60 Polestar (2013)" by Myedsu, [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). Changed for this game.
 
+"Range Rover Evoque" by minghau, [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). Changed for this game.
+
 Map data © [OpenStreetMap contributors](https://www.openstreetmap.org/copyright), Open Database License.
