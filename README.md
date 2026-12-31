@@ -1,0 +1,23 @@
+# Glacier Ridge
+
+An open-world driving game for the browser, set on a small Iceland. Needs a computer with a keyboard or gamepad and a browser with WebGL 2.
+
+## Credits
+
+"(FREE) Porsche 911 Carrera 4S" by Karol Miklas, Lionsharp Studios, [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/). Changed for this game. The changed model files (`assets/porsche-911-*`) are under the same licence, CC BY-SA 4.0.
+
+"Fiat 500 Abarth" by attix84work, [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). Changed for this game.
+
+"Audi A3 2021 trim" by WillisChiejina, [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). Changed for this game.
+
+"R.I.P AVENTADOR" by SDC PERFORMANCE, [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). Changed for this game.
+
+"Free Bugatti Chiron" by ALIEEEN, [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). Changed for this game.
+
+"McLaren 720s Spider" by Mpgs.studio3DModels, [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). Changed for this game.
+
+"Mercedes Amg One" by 3dblender_1, [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). Changed for this game.
+
+"Detailed SF90 Stradale with accurate interior" by j€†x ÆRøΩ∂†¶c∂[, [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). Changed for this game.
+
+Map data © [OpenStreetMap contributors](https://www.openstreetmap.org/copyright), Open Database License.
