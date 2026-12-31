@@ -34,4 +34,6 @@ An open-world driving game for the browser, set on a small Iceland. Needs a comp
 
 "Toyota GR86" by markcedrickpizarro587, first made by Ghøst (3D Warehouse) and edited by Beyrd, [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). Changed for this game.
 
+"Volvo V60 Polestar (2013)" by Myedsu, [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). Changed for this game.
+
 Map data © [OpenStreetMap contributors](https://www.openstreetmap.org/copyright), Open Database License.
