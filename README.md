@@ -28,4 +28,8 @@ An open-world driving game for the browser, set on a small Iceland. Needs a comp
 
 "Chevrolet Corvette" by Waven, [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). Changed for this game.
 
+"Mercedes Benz AMG G63" by codin.supreme, [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). Changed for this game.
+
+"Mini Cooper S" by Vaflois, [Sketchfab Free Standard licence](https://sketchfab.com/licenses). Changed for this game.
+
 Map data © [OpenStreetMap contributors](https://www.openstreetmap.org/copyright), Open Database License.
