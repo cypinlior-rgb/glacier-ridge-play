@@ -40,4 +40,12 @@ An open-world driving game for the browser, set on a small Iceland. Needs a comp
 
 "Yaris GR 2026" by Tawy_Awy, [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). Changed for this game.
 
+"Ford Raptor F-150" by shindedhirendra780, [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). Changed for this game.
+
+"Jaguar F-type READ DESCRIPTION!!" by Jackbooth325, [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). Changed for this game.
+
+"3K FOLLOWERS" (Lotus Elise) by Stéphane Agullo (sa3d), [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). Changed for this game.
+
+"Aston Martin DB11 2017" by Waqas Alam, [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). Changed for this game.
+
 Map data © [OpenStreetMap contributors](https://www.openstreetmap.org/copyright), Open Database License.
