@@ -20,4 +20,6 @@ An open-world driving game for the browser, set on a small Iceland. Needs a comp
 
 "Detailed SF90 Stradale with accurate interior" by j€†x ÆRøΩ∂†¶c∂[, [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). Changed for this game.
 
+"BMW M3 Sedan topaz blue car" by stefrolland, [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). Changed for this game.
+
 Map data © [OpenStreetMap contributors](https://www.openstreetmap.org/copyright), Open Database License.
